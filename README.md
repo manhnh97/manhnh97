@@ -1,11 +1,18 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="ManhNH — The Future Yield: learn deeply, build deliberately, and yield the future" />
+  <img src="./assets/hero.svg" width="100%" alt="ManhNH — The Future Yield" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=620&height=45&lines=Full-stack+apps+%26+Python+tools;Software+quality+built+in;Systems+%C2%B7+Networks+%C2%B7+Security;Always+learning.+Always+building." alt="Typing animation: Full-stack apps and Python tools; software quality built in; systems, networks, and security; always learning and building" />
+  </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/manhnh97?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-0B1F33?style=for-the-badge&logo=github&logoColor=BAE6FD" alt="Explore repositories" /></a>
-  <a href="https://t.me/manhjisme"><img src="https://img.shields.io/badge/TELEGRAM-0B1F33?style=for-the-badge&logo=telegram&logoColor=BAE6FD" alt="Telegram" /></a>
-  <a href="https://www.facebook.com/manhjisme"><img src="https://img.shields.io/badge/FACEBOOK-0B1F33?style=for-the-badge&logo=facebook&logoColor=BAE6FD" alt="Facebook" /></a>
+  <a href="https://t.me/manhjisme"><img src="https://img.shields.io/badge/TELEGRAM-0B1F33?style=for-the-badge&logo=telegram&logoColor=BAE6FD" alt="Contact ManhNH on Telegram" /></a>
+  <a href="https://x.com/Manhjisme"><img src="https://img.shields.io/badge/X-0B1F33?style=for-the-badge&logo=x&logoColor=BAE6FD" alt="Follow ManhNH on X" /></a>
+  <a href="https://discord.com/users/461099176021852181"><img src="https://img.shields.io/badge/DISCORD-0B1F33?style=for-the-badge&logo=discord&logoColor=BAE6FD" alt="View ManhNH on Discord" /></a>
 </p>
 
 <p align="center">
@@ -15,30 +22,11 @@
 
 ## 01 // #identity
 
-<p>
-  <img src="https://img.shields.io/badge/FOCUS_2027-LEARNING_%26_BUILDING-0B1F33?style=flat-square&labelColor=164E63&color=0369A1" alt="2027 focus: learning and building" />
-</p>
+Quality-minded software builder from Hanoi. I create full-stack applications, Python utilities, bots, and network-focused tools—with testing built into the engineering process.
 
-<table>
-  <tr>
-    <td width="52%" valign="top">
-      <h3>MANHNH <sub>@the-future-yield</sub></h3>
-      <p><strong>Quality-minded software builder from Hanoi.</strong></p>
-      <p>I build full-stack applications, Python utilities, bots, and network-focused tools. Testing is part of engineering—not a final checkbox.</p>
-      <p><code>FULL STACK</code> <code>SOFTWARE QUALITY</code> <code>OPEN SOURCE</code></p>
-    </td>
-    <td width="48%" valign="top">
-      <h3>◉ CURRENT SIGNAL</h3>
-      <p><strong>Building</strong><br />TypeScript · JavaScript · Python</p>
-      <p><strong>Verifying</strong><br />Software testing · APIs · CI quality</p>
-      <p><strong>Understanding</strong><br />Networking · Linux · reliable systems</p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <code>LEARN</code>&nbsp;→&nbsp;<code>BUILD</code>&nbsp;→&nbsp;<code>TEST</code>&nbsp;→&nbsp;<code>DOCUMENT</code>&nbsp;→&nbsp;<code>SHARE</code>&nbsp;→&nbsp;<code>IMPROVE</code>
-</p>
+- **Build:** TypeScript · JavaScript · Python
+- **Verify:** Software testing · APIs · CI quality
+- **Understand:** Networking · Linux · reliable systems
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,nextjs,nodejs,react,postgres,redis,docker,cloudflare,workers,fastapi,py,rust,bash,linux,git,github,vscode&perline=9" alt="TypeScript, JavaScript, Next.js, Node.js, React, PostgreSQL, Redis, Docker, Cloudflare, Workers, FastAPI, Python, Rust, Bash, Linux, Git, GitHub, and VS Code" />
@@ -49,23 +37,13 @@
 
 ## 02 // #roadmap-2027
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>◈ Systems & Security</h3>
-      <p><strong>Reverse engineering</strong><br />Assembly foundations, executable formats, debuggers, and static/dynamic analysis.</p>
-      <p><strong>Ethical penetration testing</strong><br />Web and network methodology, controlled labs, reporting, remediation, and responsible disclosure.</p>
-      <p><strong>Networking</strong><br />TCP/IP, DNS, routing, packet analysis, proxies, VPNs, firewalls, and troubleshooting.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>◇ Engineering Depth</h3>
-      <p><strong>Rust</strong><br />Ownership, error handling, concurrency, CLI tools, network utilities, and systems fundamentals.</p>
-      <p><strong>TypeScript / JavaScript</strong><br />Maintainable full-stack systems, APIs, testing, performance, automation, and developer experience.</p>
-      <p><strong>Python</strong><br />Security tooling, network automation, data processing, APIs, tests, and clean packaging.</p>
-      <p><strong>Software testing & quality</strong><br />Test design, unit and integration tests, API and end-to-end validation, regression testing, performance checks, security testing, test automation, and CI quality gates.</p>
-    </td>
-  </tr>
-</table>
+| Track           | Focus                                                                             |
+| --------------- | --------------------------------------------------------------------------------- |
+| **Systems**     | Rust · ownership · concurrency · CLI and network utilities                        |
+| **Security**    | Reverse engineering · authorized penetration testing · responsible disclosure     |
+| **Networking**  | TCP/IP · DNS · routing · packet analysis · proxies and firewalls                  |
+| **Engineering** | Maintainable TypeScript, JavaScript, and Python · APIs · automation               |
+| **Quality**     | Unit, integration, API, end-to-end, regression, performance, and security testing |
 
 > [!IMPORTANT]
 > All security research and testing is limited to systems I own or have explicit permission to assess.
@@ -97,53 +75,41 @@
       <code>JAVASCRIPT</code> <code>NETWORKING</code>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/manhnh97/PingDomainStatus">PingDomainStatus ↗</a></h3>
-      <p>Python utilities for checking domain reachability.</p>
-      <code>PYTHON</code> <code>NETWORKING</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/manhnh97/ScanDomainVulnerabilityofDNS">DNS Scanner ↗</a></h3>
-      <p>DNS-focused checks and experiments written in Python.</p>
-      <code>PYTHON</code> <code>DNS</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/manhnh97/Testflight_Departures">Testflight Departures ↗</a></h3>
-      <p>A Python companion project for tracking TestFlight link changes.</p>
-      <code>PYTHON</code> <code>MIT</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Open-source by design</h3>
-      <p>Public code, visible progress, and room for issues, discussions, forks, and contributions.</p>
-      <code>LEARN</code> <code>BUILD</code> <code>SHARE</code>
-    </td>
-  </tr>
 </table>
 
-<p align="center"><a href="https://github.com/manhnh97?tab=repositories"><strong>VIEW ALL REPOSITORIES →</strong></a></p>
+**More:** [Testflight Departures](https://github.com/manhnh97/Testflight_Departures) · [PingDomainStatus](https://github.com/manhnh97/PingDomainStatus) · [DNS Scanner](https://github.com/manhnh97/ScanDomainVulnerabilityofDNS)
+
+<p align="center"><a href="https://github.com/manhnh97?tab=repositories"><strong>Explore all repositories →</strong></a></p>
 
 ## 04 // #contribute
 
-My profile is powered by public repositories—not private analytics or generated contribution claims. The best signal is the work itself: readable code, useful documentation, honest history, and projects that other developers can inspect and improve.
-
-<table>
-  <tr>
-    <td align="center" width="25%"><strong>BUILD</strong><br /><sub>Practical tools</sub></td>
-    <td align="center" width="25%"><strong>DOCUMENT</strong><br /><sub>Clear decisions</sub></td>
-    <td align="center" width="25%"><strong>COLLABORATE</strong><br /><sub>Issues & discussions</sub></td>
-    <td align="center" width="25%"><strong>IMPROVE</strong><br /><sub>Iteration in public</sub></td>
-  </tr>
-</table>
+Useful code, clear documentation, reproducible issues, and thoughtful reviews are always welcome.
 
 <p align="center">
-  <a href="https://github.com/manhnh97/testflighty/issues"><strong>REPORT AN ISSUE</strong></a>
+  <a href="https://github.com/manhnh97/testflighty/issues"><strong>Report an issue</strong></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://github.com/manhnh97/testflighty/discussions"><strong>JOIN A DISCUSSION</strong></a>
+  <a href="https://github.com/manhnh97/testflighty/discussions"><strong>Join a discussion</strong></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://github.com/manhnh97/testflighty/fork"><strong>FORK THE FLAGSHIP</strong></a>
+  <a href="https://github.com/manhnh97/testflighty/fork"><strong>Fork testflighty</strong></a>
+</p>
+
+## 05 // #network
+
+**Community**
+
+<p>
+  <a href="https://t.me/nghienplusofficial"><img src="https://img.shields.io/badge/NGHIỆN_PLUS-0B1F33?style=flat-square&logo=telegram&logoColor=BAE6FD" alt="Join Nghiện Plus Official on Telegram" /></a>
+  <a href="https://www.facebook.com/groups/nghiencongviet/"><img src="https://img.shields.io/badge/NGHIỆN_CÕNG_V1-0B1F33?style=flat-square&logo=facebook&logoColor=BAE6FD" alt="Join Nghiện Cõng V1 on Facebook" /></a>
+  <a href="https://www.facebook.com/groups/nghiencongviet2/"><img src="https://img.shields.io/badge/NGHIỆN_CÕNG_V2-0B1F33?style=flat-square&logo=facebook&logoColor=BAE6FD" alt="Join Nghiện Cõng V2 on Facebook" /></a>
+  <a href="https://www.facebook.com/groups/nghiencongviet3/"><img src="https://img.shields.io/badge/NGHIỆN_CÕNG_V3-0B1F33?style=flat-square&logo=facebook&logoColor=BAE6FD" alt="Join Nghiện Cõng V3 on Facebook" /></a>
+</p>
+
+**The Future Yield**
+
+<p>
+  <a href="https://discord.gg/uPFExjDtG"><img src="https://img.shields.io/badge/TFY_DISCORD-0B1F33?style=flat-square&logo=discord&logoColor=BAE6FD" alt="Join The Future Yield on Discord" /></a>
+  <a href="https://www.facebook.com/share/g/1ASg4Fnr3r/"><img src="https://img.shields.io/badge/TFY_FACEBOOK-0B1F33?style=flat-square&logo=facebook&logoColor=BAE6FD" alt="Join The Future Yield on Facebook" /></a>
+  <a href="https://t.me/tfymmo"><img src="https://img.shields.io/badge/TFY_MMO-0B1F33?style=flat-square&logo=telegram&logoColor=BAE6FD" alt="Join TFY MMO on Telegram" /></a>
 </p>
 
 ---

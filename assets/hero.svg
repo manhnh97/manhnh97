@@ -1,12 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
   <title id="title">ManhNH — The Future Yield</title>
-  <desc id="desc">A centered, animated midnight-glass and sky-blue banner for ManhNH and The Future Yield.</desc>
+  <desc id="desc">A centered midnight-glass brand banner with sky-blue aurora light and subtle star-like decoration for ManhNH and The Future Yield.</desc>
   <defs>
-    <clipPath id="frame"><rect width="1200" height="380" rx="28" /></clipPath>
-    <clipPath id="message-one-reveal"><rect class="type-mask mask-one" x="350" y="232" width="500" height="42" /></clipPath>
-    <clipPath id="message-two-reveal"><rect class="type-mask mask-two" x="350" y="232" width="500" height="42" /></clipPath>
-    <clipPath id="message-three-reveal"><rect class="type-mask mask-three" x="350" y="232" width="500" height="42" /></clipPath>
-    <clipPath id="message-four-reveal"><rect class="type-mask mask-four" x="350" y="232" width="500" height="42" /></clipPath>
+    <clipPath id="frame"><rect width="1200" height="300" rx="28" /></clipPath>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#020617" /><stop offset="0.52" stop-color="#071525" /><stop offset="1" stop-color="#0b1f33" />
     </linearGradient>
@@ -16,72 +12,61 @@
     <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#38bdf8" stop-opacity="0" /><stop offset="0.5" stop-color="#bae6fd" /><stop offset="1" stop-color="#38bdf8" stop-opacity="0" />
     </linearGradient>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="0.38" stop-color="#38bdf8" stop-opacity="0.32" />
+      <stop offset="0.62" stop-color="#818cf8" stop-opacity="0.18" />
+      <stop offset="1" stop-color="#c084fc" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="border-shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0369a1" /><stop offset="0.38" stop-color="#7dd3fc" /><stop offset="0.5" stop-color="#f8fafc" /><stop offset="0.62" stop-color="#38bdf8" /><stop offset="1" stop-color="#0369a1" />
+    </linearGradient>
     <radialGradient id="ambient"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.16" /><stop offset="0.55" stop-color="#0369a1" stop-opacity="0.08" /><stop offset="1" stop-color="#020617" stop-opacity="0" /></radialGradient>
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#bae6fd" stroke-opacity="0.035" /></pattern>
     <filter id="blur"><feGaussianBlur stdDeviation="30" /></filter>
+    <filter id="aurora-blur" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="18" /></filter>
+    <filter id="sparkle-glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.5" result="glow" /><feMerge><feMergeNode in="glow" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
     <style>
       .ambient-glow { animation: breathe 6s ease-in-out infinite; transform-origin: center; }
       .scan { animation: scan 8s ease-in-out infinite; }
-      .signal { animation: signal 4s ease-in-out infinite; }
-      .node { animation: pulse 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-      .node-b { animation-delay: 0.6s; }
-      .node-c { animation-delay: 1.2s; }
-      .message { opacity: 0; animation: message-cycle 20s linear infinite; }
-      .type-mask { transform: scaleX(0); transform-box: fill-box; transform-origin: left center; animation: type-reveal 20s steps(32, end) infinite; }
-      .caret { opacity: 0; animation: caret 20s steps(32, end) infinite; }
-      .message-two, .mask-two, .caret-two { animation-delay: 5s; }
-      .message-three, .mask-three, .caret-three { animation-delay: 10s; }
-      .message-four, .mask-four, .caret-four { animation-delay: 15s; }
+      .aurora-ribbon { animation: aurora-drift 10s ease-in-out infinite; }
+      .sparkle { animation: twinkle 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .sparkle-b { animation-delay: 1.3s; }
+      .sparkle-c { animation-delay: 2.6s; }
+      .star { animation: star-fade 5s ease-in-out infinite; }
+      .star-b { animation-delay: 1.7s; }
+      .star-c { animation-delay: 3.2s; }
       @keyframes breathe { 0%, 100% { opacity: 0.45; transform: scale(0.92); } 50% { opacity: 0.9; transform: scale(1.08); } }
       @keyframes scan { 0%, 100% { transform: translateX(-420px); opacity: 0; } 20%, 80% { opacity: 0.5; } 50% { transform: translateX(420px); opacity: 0.8; } }
-      @keyframes signal { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
-      @keyframes pulse { 0%, 100% { opacity: 0.55; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.2); } }
-      @keyframes type-reveal {
-        0%, 1% { transform: scaleX(0); }
-        13%, 19% { transform: scaleX(1); }
-        24%, 100% { transform: scaleX(0); }
-      }
-      @keyframes message-cycle { 0%, 24% { opacity: 1; } 25%, 100% { opacity: 0; } }
-      @keyframes caret {
-        0%, 1% { transform: translateX(-250px); opacity: 1; }
-        13%, 19% { transform: translateX(250px); opacity: 1; }
-        24%, 100% { transform: translateX(-250px); opacity: 0; }
-        4%, 9%, 16%, 22% { opacity: 0; }
-      }
+      @keyframes aurora-drift { 0%, 100% { transform: translateX(-24px); opacity: 0.45; } 50% { transform: translateX(24px); opacity: 0.8; } }
+      @keyframes twinkle { 0%, 100% { opacity: 0.3; transform: scale(0.7) rotate(0deg); } 50% { opacity: 1; transform: scale(1.15) rotate(45deg); } }
+      @keyframes star-fade { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.75; } }
       @media (prefers-reduced-motion: reduce) {
-        .ambient-glow, .scan, .signal, .node, .message, .type-mask, .caret { animation: none; }
-        .message-one { opacity: 1; }
-        .message-two, .message-three, .message-four { display: none; }
-        .mask-one { transform: scaleX(1); }
-        .caret { display: none; }
+        .ambient-glow, .scan, .aurora-ribbon, .sparkle, .star { animation: none; }
       }
     </style>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1200" height="380" fill="url(#background)" /><rect width="1200" height="380" fill="url(#grid)" />
-    <ellipse class="ambient-glow" cx="600" cy="180" rx="410" ry="220" fill="url(#ambient)" filter="url(#blur)" />
-    <rect class="scan" x="520" y="-80" width="160" height="540" fill="url(#signal)" opacity="0.45" transform="rotate(16 600 190)" />
+    <rect width="1200" height="300" fill="url(#background)" /><rect width="1200" height="300" fill="url(#grid)" />
+    <ellipse class="ambient-glow" cx="600" cy="150" rx="410" ry="190" fill="url(#ambient)" filter="url(#blur)" />
+    <path class="aurora-ribbon" d="M120 214C290 104 382 246 540 132S824 92 1080 198" fill="none" stroke="url(#aurora)" stroke-width="52" stroke-linecap="round" filter="url(#aurora-blur)" opacity="0.65" />
+    <rect class="scan" x="520" y="-100" width="160" height="500" fill="url(#signal)" opacity="0.45" transform="rotate(16 600 150)" />
+    <g fill="#bae6fd" filter="url(#sparkle-glow)" aria-hidden="true">
+      <path class="sparkle" d="M188 86l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" />
+      <path class="sparkle sparkle-b" d="M1010 80l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" />
+      <path class="sparkle sparkle-c" d="M1068 220l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" />
+    </g>
+    <g fill="#7dd3fc" aria-hidden="true">
+      <circle class="star" cx="126" cy="154" r="2" /><circle class="star star-b" cx="254" cy="224" r="1.5" /><circle class="star star-c" cx="326" cy="78" r="1.8" />
+      <circle class="star star-b" cx="892" cy="64" r="1.5" /><circle class="star star-c" cx="954" cy="214" r="2" /><circle class="star" cx="1122" cy="142" r="1.6" />
+    </g>
     <g fill="none" stroke="#7dd3fc" stroke-opacity="0.13">
-      <path d="M92 80H330L370 40H830L870 80H1108" /><path d="M92 300H330L370 340H830L870 300H1108" />
+      <path d="M92 64H330L370 28H830L870 64H1108" /><path d="M92 236H330L370 272H830L870 236H1108" />
     </g>
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">
-      <text x="600" y="145" fill="#f8fafc" font-size="62" font-weight="700" letter-spacing="6">MANHNH</text>
-      <text x="600" y="207" fill="url(#brand)" font-size="39" font-weight="700" letter-spacing="5">THE FUTURE YIELD</text>
-      <g fill="#a8c5d8" font-size="15" letter-spacing="1.8">
-        <text class="message message-one" clip-path="url(#message-one-reveal)" x="600" y="258">FULL-STACK APPS &amp; PYTHON TOOLS</text>
-        <text class="message message-two" clip-path="url(#message-two-reveal)" x="600" y="258">SOFTWARE QUALITY BUILT IN</text>
-        <text class="message message-three" clip-path="url(#message-three-reveal)" x="600" y="258">SYSTEMS · NETWORKS · SECURITY</text>
-        <text class="message message-four" clip-path="url(#message-four-reveal)" x="600" y="258">ALWAYS LEARNING. ALWAYS BUILDING.</text>
-      </g>
-      <rect class="caret caret-one" x="598" y="240" width="2" height="22" rx="1" fill="#bae6fd" />
-      <rect class="caret caret-two" x="598" y="240" width="2" height="22" rx="1" fill="#bae6fd" />
-      <rect class="caret caret-three" x="598" y="240" width="2" height="22" rx="1" fill="#bae6fd" />
-      <rect class="caret caret-four" x="598" y="240" width="2" height="22" rx="1" fill="#bae6fd" />
-    </g>
-    <g class="signal">
-      <path d="M430 302H770" stroke="url(#signal)" stroke-width="2" />
-      <circle class="node" cx="555" cy="302" r="4" fill="#bae6fd" /><circle class="node node-b" cx="600" cy="302" r="4" fill="#38bdf8" /><circle class="node node-c" cx="645" cy="302" r="4" fill="#0369a1" />
+      <text x="600" y="132" fill="#f8fafc" font-size="62" font-weight="700" letter-spacing="6">MANHNH</text>
+      <text x="600" y="194" fill="url(#brand)" font-size="39" font-weight="700" letter-spacing="5">THE FUTURE YIELD</text>
     </g>
   </g>
-  <rect x="1" y="1" width="1198" height="378" rx="27" fill="none" stroke="url(#brand)" stroke-opacity="0.3" />
+  <rect x="1" y="1" width="1198" height="298" rx="27" fill="none" stroke="url(#border-shimmer)" stroke-opacity="0.48" />
 </svg>
