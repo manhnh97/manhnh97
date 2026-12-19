@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Manhihi — building beyond the interface</title>
+  <desc id="desc">A dark futuristic banner for a developer focused on software, testing, systems, networks, and security.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816"/>
+      <stop offset="0.55" stop-color="#0a1024"/>
+      <stop offset="1" stop-color="#080515"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#22d3ee"/>
+      <stop offset="0.52" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#22d3ee" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0v48" fill="none" stroke="#94a3b8" stroke-opacity=".07"/>
+    </pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#grid)"/>
+  <circle cx="970" cy="90" r="230" fill="url(#glow)" filter="url(#soft)"/>
+  <circle cx="1100" cy="330" r="190" fill="#a855f7" opacity=".06" filter="url(#soft)"/>
+  <path d="M760 65h330l55 55v215H815l-55-55z" fill="#0b1225" stroke="url(#accent)" stroke-opacity=".45"/>
+  <path d="M790 104h255M790 136h180M790 168h240" stroke="#64748b" stroke-opacity=".28"/>
+  <circle cx="1077" cy="104" r="5" fill="#22d3ee"/>
+  <circle cx="1097" cy="104" r="5" fill="#818cf8"/>
+  <circle cx="1117" cy="104" r="5" fill="#c084fc"/>
+  <path d="M820 240l38-38 38 38 54-74 46 58 43-32 55 48" fill="none" stroke="url(#accent)" stroke-width="3"/>
+  <path d="M820 270h250" stroke="#64748b" stroke-opacity=".22"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="72" y="78" fill="#22d3ee" font-size="16" letter-spacing="4">MANH // 2027</text>
+    <text x="72" y="166" fill="#f8fafc" font-size="54" font-weight="700">BUILDING BEYOND</text>
+    <text x="72" y="226" fill="url(#accent)" font-size="54" font-weight="700">THE INTERFACE.</text>
+    <text x="75" y="279" fill="#94a3b8" font-size="18">software · testing · systems · networks · security</text>
+    <rect x="72" y="322" width="282" height="44" rx="22" fill="#0e172d" stroke="#22d3ee" stroke-opacity=".5"/>
+    <circle cx="96" cy="344" r="5" fill="#34d399"/>
+    <text x="112" y="350" fill="#cbd5e1" font-size="14">HANOI, VIETNAM  /  ONLINE</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="418" rx="27" fill="none" stroke="url(#accent)" stroke-opacity=".25"/>
+</svg>
