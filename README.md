@@ -1,34 +1,51 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Manhihi — building beyond the interface: software, testing, systems, networks, and security" />
+  <img src="./assets/hero.svg" width="100%" alt="ManhNH — The Future Yield: learn deeply, build deliberately, and yield the future" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/manhnh97?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-0B1225?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Explore repositories" /></a>
-  <a href="https://t.me/manhjisme"><img src="https://img.shields.io/badge/TELEGRAM-0B1225?style=for-the-badge&logo=telegram&logoColor=818CF8" alt="Telegram" /></a>
-  <a href="https://www.facebook.com/manhjisme"><img src="https://img.shields.io/badge/FACEBOOK-0B1225?style=for-the-badge&logo=facebook&logoColor=C084FC" alt="Facebook" /></a>
+  <a href="https://github.com/manhnh97?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-0B1F33?style=for-the-badge&logo=github&logoColor=BAE6FD" alt="Explore repositories" /></a>
+  <a href="https://t.me/manhjisme"><img src="https://img.shields.io/badge/TELEGRAM-0B1F33?style=for-the-badge&logo=telegram&logoColor=BAE6FD" alt="Telegram" /></a>
+  <a href="https://www.facebook.com/manhjisme"><img src="https://img.shields.io/badge/FACEBOOK-0B1F33?style=for-the-badge&logo=facebook&logoColor=BAE6FD" alt="Facebook" /></a>
 </p>
 
 <p align="center">
-  <code>FULL-STACK BUILDER</code>&nbsp;&nbsp;•&nbsp;&nbsp;<code>QUALITY-MINDED ENGINEER</code>&nbsp;&nbsp;•&nbsp;&nbsp;<code>SYSTEMS LEARNER</code>
+  <a href="https://github.com/manhnh97?tab=followers"><img src="https://img.shields.io/github/followers/manhnh97?style=flat-square&label=FOLLOWERS&labelColor=0B1F33&color=0369A1" alt="GitHub followers" /></a>
+  <a href="https://github.com/manhnh97?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/manhnh97?style=flat-square&affiliations=OWNER&label=TOTAL%20STARS&labelColor=0B1F33&color=0284C7" alt="Stars across repositories owned by manhnh97" /></a>
 </p>
 
-## 01 // Profile
+## 01 // #identity
 
-I build full-stack applications, Python utilities, bots, and network-focused tools. I treat software testing as part of engineering—not a final checkbox. My approach is simple: understand the fundamentals, define expected behavior, ship something useful, verify it, document the process, and improve it in public.
+<p>
+  <img src="https://img.shields.io/badge/FOCUS_2027-LEARNING_%26_BUILDING-0B1F33?style=flat-square&labelColor=164E63&color=0369A1" alt="2027 focus: learning and building" />
+</p>
 
-```text
-CURRENT SIGNAL  TypeScript · JavaScript · Python · Software Testing · Networking
-NEXT FRONTIER   Rust · Reverse Engineering · Ethical Penetration Testing
-LONG VIEW       Reliable systems · Cybersecurity · Human-centered Industry 5.0+
-OPERATING MODE  Learn → Build → Test → Document → Share → Improve
-```
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <h3>MANHNH <sub>@the-future-yield</sub></h3>
+      <p><strong>Quality-minded software builder from Hanoi.</strong></p>
+      <p>I build full-stack applications, Python utilities, bots, and network-focused tools. Testing is part of engineering—not a final checkbox.</p>
+      <p><code>FULL STACK</code> <code>SOFTWARE QUALITY</code> <code>OPEN SOURCE</code></p>
+    </td>
+    <td width="48%" valign="top">
+      <h3>◉ CURRENT SIGNAL</h3>
+      <p><strong>Building</strong><br />TypeScript · JavaScript · Python</p>
+      <p><strong>Verifying</strong><br />Software testing · APIs · CI quality</p>
+      <p><strong>Understanding</strong><br />Networking · Linux · reliable systems</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <code>LEARN</code>&nbsp;→&nbsp;<code>BUILD</code>&nbsp;→&nbsp;<code>TEST</code>&nbsp;→&nbsp;<code>DOCUMENT</code>&nbsp;→&nbsp;<code>SHARE</code>&nbsp;→&nbsp;<code>IMPROVE</code>
+</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,nextjs,nodejs,react,postgres,redis,docker,cloudflare,workers,fastapi,py,rust,bash,linux,git,github,vscode&perline=9" alt="TypeScript, JavaScript, Next.js, Node.js, React, PostgreSQL, Redis, Docker, Cloudflare, Workers, FastAPI, Python, Rust, Bash, Linux, Git, GitHub, and VS Code" />
 </p>
 
 > [!NOTE]
-> Rust and security are my 2027 learning frontier—not claims of mastery. I value honest progress over inflated skill lists.
+> **Next frontier:** Rust, reverse engineering, and ethical penetration testing. These are learning goals—not claims of mastery.
 
 ## 02 // Mission 2027
 
@@ -132,6 +149,6 @@ My profile is powered by public repositories—not private analytics or generate
 ---
 
 <p align="center">
-  <strong>HARD WORK FIRST. ACHIEVEMENTS FOLLOW.</strong><br />
-  <sub>Building useful things from Hanoi, Vietnam.</sub>
+  <strong>LEARN DEEPLY. BUILD DELIBERATELY. YIELD THE FUTURE.</strong><br />
+  <sub>ManhNH · The Future Yield · Hanoi, Vietnam</sub>
 </p>

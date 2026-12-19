@@ -1,45 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-  <title id="title">Manhihi — building beyond the interface</title>
-  <desc id="desc">A dark futuristic banner for a developer focused on software, testing, systems, networks, and security.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">ManhNH — The Future Yield</title>
+  <desc id="desc">A centered, animated midnight-glass and sky-blue banner for ManhNH and The Future Yield.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#050816"/>
-      <stop offset="0.55" stop-color="#0a1024"/>
-      <stop offset="1" stop-color="#080515"/>
+    <clipPath id="frame"><rect width="1200" height="380" rx="28" /></clipPath>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617" /><stop offset="0.52" stop-color="#071525" /><stop offset="1" stop-color="#0b1f33" />
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#22d3ee"/>
-      <stop offset="0.52" stop-color="#818cf8"/>
-      <stop offset="1" stop-color="#c084fc"/>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#bae6fd" /><stop offset="0.5" stop-color="#38bdf8" /><stop offset="1" stop-color="#0369a1" />
     </linearGradient>
-    <radialGradient id="glow">
-      <stop stop-color="#22d3ee" stop-opacity=".2"/>
-      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0v48" fill="none" stroke="#94a3b8" stroke-opacity=".07"/>
-    </pattern>
-    <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0" /><stop offset="0.5" stop-color="#bae6fd" /><stop offset="1" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="ambient"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.16" /><stop offset="0.55" stop-color="#0369a1" stop-opacity="0.08" /><stop offset="1" stop-color="#020617" stop-opacity="0" /></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#bae6fd" stroke-opacity="0.035" /></pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="30" /></filter>
+    <style>
+      .ambient-glow { animation: breathe 6s ease-in-out infinite; transform-origin: center; }
+      .scan { animation: scan 8s ease-in-out infinite; }
+      .signal { animation: signal 4s ease-in-out infinite; }
+      .node { animation: pulse 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .node-b { animation-delay: 0.6s; }
+      .node-c { animation-delay: 1.2s; }
+      .tagline-step { opacity: 0; animation: rotate-tagline 9s ease-in-out infinite; }
+      .tagline-learn { opacity: 1; }
+      .tagline-build { animation-delay: 3s; }
+      .tagline-yield { animation-delay: 6s; }
+      .tagline-static { display: none; }
+      @keyframes breathe { 0%, 100% { opacity: 0.45; transform: scale(0.92); } 50% { opacity: 0.9; transform: scale(1.08); } }
+      @keyframes scan { 0%, 100% { transform: translateX(-420px); opacity: 0; } 20%, 80% { opacity: 0.5; } 50% { transform: translateX(420px); opacity: 0.8; } }
+      @keyframes signal { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.55; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.2); } }
+      @keyframes rotate-tagline {
+        0% { opacity: 0; transform: translateY(8px); }
+        6%, 27% { opacity: 1; transform: translateY(0); }
+        33%, 100% { opacity: 0; transform: translateY(-8px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .ambient-glow, .scan, .signal, .node, .tagline-step { animation: none; }
+        .tagline-step { display: none; }
+        .tagline-static { display: inline; }
+      }
+    </style>
   </defs>
-  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
-  <rect width="1200" height="420" rx="28" fill="url(#grid)"/>
-  <circle cx="970" cy="90" r="230" fill="url(#glow)" filter="url(#soft)"/>
-  <circle cx="1100" cy="330" r="190" fill="#a855f7" opacity=".06" filter="url(#soft)"/>
-  <path d="M760 65h330l55 55v215H815l-55-55z" fill="#0b1225" stroke="url(#accent)" stroke-opacity=".45"/>
-  <path d="M790 104h255M790 136h180M790 168h240" stroke="#64748b" stroke-opacity=".28"/>
-  <circle cx="1077" cy="104" r="5" fill="#22d3ee"/>
-  <circle cx="1097" cy="104" r="5" fill="#818cf8"/>
-  <circle cx="1117" cy="104" r="5" fill="#c084fc"/>
-  <path d="M820 240l38-38 38 38 54-74 46 58 43-32 55 48" fill="none" stroke="url(#accent)" stroke-width="3"/>
-  <path d="M820 270h250" stroke="#64748b" stroke-opacity=".22"/>
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-    <text x="72" y="78" fill="#22d3ee" font-size="16" letter-spacing="4">MANH // 2027</text>
-    <text x="72" y="166" fill="#f8fafc" font-size="54" font-weight="700">BUILDING BEYOND</text>
-    <text x="72" y="226" fill="url(#accent)" font-size="54" font-weight="700">THE INTERFACE.</text>
-    <text x="75" y="279" fill="#94a3b8" font-size="18">software · testing · systems · networks · security</text>
-    <rect x="72" y="322" width="282" height="44" rx="22" fill="#0e172d" stroke="#22d3ee" stroke-opacity=".5"/>
-    <circle cx="96" cy="344" r="5" fill="#34d399"/>
-    <text x="112" y="350" fill="#cbd5e1" font-size="14">HANOI, VIETNAM  /  ONLINE</text>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="380" fill="url(#background)" /><rect width="1200" height="380" fill="url(#grid)" />
+    <ellipse class="ambient-glow" cx="600" cy="180" rx="410" ry="220" fill="url(#ambient)" filter="url(#blur)" />
+    <rect class="scan" x="520" y="-80" width="160" height="540" fill="url(#signal)" opacity="0.45" transform="rotate(16 600 190)" />
+    <g fill="none" stroke="#7dd3fc" stroke-opacity="0.13">
+      <path d="M92 80H330L370 40H830L870 80H1108" /><path d="M92 300H330L370 340H830L870 300H1108" />
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">
+      <text x="600" y="145" fill="#f8fafc" font-size="62" font-weight="700" letter-spacing="6">MANHNH</text>
+      <text x="600" y="207" fill="url(#brand)" font-size="39" font-weight="700" letter-spacing="5">THE FUTURE YIELD</text>
+      <g fill="#a8c5d8" font-size="17" letter-spacing="3">
+        <text class="tagline-step tagline-learn" x="600" y="258">LEARN DEEPLY</text>
+        <text class="tagline-step tagline-build" x="600" y="258">BUILD DELIBERATELY</text>
+        <text class="tagline-step tagline-yield" x="600" y="258">YIELD THE FUTURE</text>
+        <text class="tagline-static" x="600" y="258" font-size="16" letter-spacing="1.3">LEARN DEEPLY  ·  BUILD DELIBERATELY  ·  YIELD THE FUTURE</text>
+      </g>
+    </g>
+    <g class="signal">
+      <path d="M430 302H770" stroke="url(#signal)" stroke-width="2" />
+      <circle class="node" cx="555" cy="302" r="4" fill="#bae6fd" /><circle class="node node-b" cx="600" cy="302" r="4" fill="#38bdf8" /><circle class="node node-c" cx="645" cy="302" r="4" fill="#0369a1" />
+    </g>
   </g>
-  <rect x="1" y="1" width="1198" height="418" rx="27" fill="none" stroke="url(#accent)" stroke-opacity=".25"/>
+  <rect x="1" y="1" width="1198" height="378" rx="27" fill="none" stroke="url(#brand)" stroke-opacity="0.3" />
 </svg>
