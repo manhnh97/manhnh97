@@ -47,7 +47,7 @@
 > [!NOTE]
 > **Next frontier:** Rust, reverse engineering, and ethical penetration testing. These are learning goals—not claims of mastery.
 
-## 02 // Mission 2027
+## 02 // #roadmap-2027
 
 <table>
   <tr>
@@ -70,7 +70,7 @@
 > [!IMPORTANT]
 > All security research and testing is limited to systems I own or have explicit permission to assess.
 
-## 03 // Selected Transmission
+## 03 // #open-source
 
 <table>
   <tr>
@@ -125,7 +125,7 @@
 
 <p align="center"><a href="https://github.com/manhnh97?tab=repositories"><strong>VIEW ALL REPOSITORIES →</strong></a></p>
 
-## 04 // Open-source Signal
+## 04 // #contribute
 
 My profile is powered by public repositories—not private analytics or generated contribution claims. The best signal is the work itself: readable code, useful documentation, honest history, and projects that other developers can inspect and improve.
 
@@ -149,6 +149,6 @@ My profile is powered by public repositories—not private analytics or generate
 ---
 
 <p align="center">
-  <strong>LEARN DEEPLY. BUILD DELIBERATELY. YIELD THE FUTURE.</strong><br />
-  <sub>ManhNH · The Future Yield · Hanoi, Vietnam</sub>
+  <strong>MANHNH · THE FUTURE YIELD</strong><br />
+  <sub>Hanoi, Vietnam · Open to thoughtful collaboration</sub>
 </p>

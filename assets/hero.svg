@@ -3,6 +3,10 @@
   <desc id="desc">A centered, animated midnight-glass and sky-blue banner for ManhNH and The Future Yield.</desc>
   <defs>
     <clipPath id="frame"><rect width="1200" height="380" rx="28" /></clipPath>
+    <clipPath id="message-one-reveal"><rect class="type-mask mask-one" x="350" y="232" width="500" height="42" /></clipPath>
+    <clipPath id="message-two-reveal"><rect class="type-mask mask-two" x="350" y="232" width="500" height="42" /></clipPath>
+    <clipPath id="message-three-reveal"><rect class="type-mask mask-three" x="350" y="232" width="500" height="42" /></clipPath>
+    <clipPath id="message-four-reveal"><rect class="type-mask mask-four" x="350" y="232" width="500" height="42" /></clipPath>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#020617" /><stop offset="0.52" stop-color="#071525" /><stop offset="1" stop-color="#0b1f33" />
     </linearGradient>
@@ -22,24 +26,34 @@
       .node { animation: pulse 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
       .node-b { animation-delay: 0.6s; }
       .node-c { animation-delay: 1.2s; }
-      .tagline-step { opacity: 0; animation: rotate-tagline 9s ease-in-out infinite; }
-      .tagline-learn { opacity: 1; }
-      .tagline-build { animation-delay: 3s; }
-      .tagline-yield { animation-delay: 6s; }
-      .tagline-static { display: none; }
+      .message { opacity: 0; animation: message-cycle 20s linear infinite; }
+      .type-mask { transform: scaleX(0); transform-box: fill-box; transform-origin: left center; animation: type-reveal 20s steps(32, end) infinite; }
+      .caret { opacity: 0; animation: caret 20s steps(32, end) infinite; }
+      .message-two, .mask-two, .caret-two { animation-delay: 5s; }
+      .message-three, .mask-three, .caret-three { animation-delay: 10s; }
+      .message-four, .mask-four, .caret-four { animation-delay: 15s; }
       @keyframes breathe { 0%, 100% { opacity: 0.45; transform: scale(0.92); } 50% { opacity: 0.9; transform: scale(1.08); } }
       @keyframes scan { 0%, 100% { transform: translateX(-420px); opacity: 0; } 20%, 80% { opacity: 0.5; } 50% { transform: translateX(420px); opacity: 0.8; } }
       @keyframes signal { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
       @keyframes pulse { 0%, 100% { opacity: 0.55; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.2); } }
-      @keyframes rotate-tagline {
-        0% { opacity: 0; transform: translateY(8px); }
-        6%, 27% { opacity: 1; transform: translateY(0); }
-        33%, 100% { opacity: 0; transform: translateY(-8px); }
+      @keyframes type-reveal {
+        0%, 1% { transform: scaleX(0); }
+        13%, 19% { transform: scaleX(1); }
+        24%, 100% { transform: scaleX(0); }
+      }
+      @keyframes message-cycle { 0%, 24% { opacity: 1; } 25%, 100% { opacity: 0; } }
+      @keyframes caret {
+        0%, 1% { transform: translateX(-250px); opacity: 1; }
+        13%, 19% { transform: translateX(250px); opacity: 1; }
+        24%, 100% { transform: translateX(-250px); opacity: 0; }
+        4%, 9%, 16%, 22% { opacity: 0; }
       }
       @media (prefers-reduced-motion: reduce) {
-        .ambient-glow, .scan, .signal, .node, .tagline-step { animation: none; }
-        .tagline-step { display: none; }
-        .tagline-static { display: inline; }
+        .ambient-glow, .scan, .signal, .node, .message, .type-mask, .caret { animation: none; }
+        .message-one { opacity: 1; }
+        .message-two, .message-three, .message-four { display: none; }
+        .mask-one { transform: scaleX(1); }
+        .caret { display: none; }
       }
     </style>
   </defs>
@@ -53,12 +67,16 @@
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">
       <text x="600" y="145" fill="#f8fafc" font-size="62" font-weight="700" letter-spacing="6">MANHNH</text>
       <text x="600" y="207" fill="url(#brand)" font-size="39" font-weight="700" letter-spacing="5">THE FUTURE YIELD</text>
-      <g fill="#a8c5d8" font-size="17" letter-spacing="3">
-        <text class="tagline-step tagline-learn" x="600" y="258">LEARN DEEPLY</text>
-        <text class="tagline-step tagline-build" x="600" y="258">BUILD DELIBERATELY</text>
-        <text class="tagline-step tagline-yield" x="600" y="258">YIELD THE FUTURE</text>
-        <text class="tagline-static" x="600" y="258" font-size="16" letter-spacing="1.3">LEARN DEEPLY  ·  BUILD DELIBERATELY  ·  YIELD THE FUTURE</text>
+      <g fill="#a8c5d8" font-size="15" letter-spacing="1.8">
+        <text class="message message-one" clip-path="url(#message-one-reveal)" x="600" y="258">FULL-STACK APPS &amp; PYTHON TOOLS</text>
+        <text class="message message-two" clip-path="url(#message-two-reveal)" x="600" y="258">SOFTWARE QUALITY BUILT IN</text>
+        <text class="message message-three" clip-path="url(#message-three-reveal)" x="600" y="258">SYSTEMS · NETWORKS · SECURITY</text>
+        <text class="message message-four" clip-path="url(#message-four-reveal)" x="600" y="258">ALWAYS LEARNING. ALWAYS BUILDING.</text>
       </g>
+      <rect class="caret caret-one" x="598" y="240" width="2" height="22" rx="1" fill="#bae6fd" />
+      <rect class="caret caret-two" x="598" y="240" width="2" height="22" rx="1" fill="#bae6fd" />
+      <rect class="caret caret-three" x="598" y="240" width="2" height="22" rx="1" fill="#bae6fd" />
+      <rect class="caret caret-four" x="598" y="240" width="2" height="22" rx="1" fill="#bae6fd" />
     </g>
     <g class="signal">
       <path d="M430 302H770" stroke="url(#signal)" stroke-width="2" />
